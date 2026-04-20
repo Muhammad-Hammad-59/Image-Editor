@@ -1,70 +1,63 @@
-# Getting Started with Create React App
+# Image Editor
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple and intuitive web-based image editor built with React. Upload your images and apply beautiful filters, adjustments, and presets in real-time.
 
-## Available Scripts
+![Image Editor Demo](https://via.placeholder.com/800x500?text=Image+Editor+Screenshot)
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+- 🎨 **Real-time Filter Adjustments** - Brightness, Saturation, Inversion, and Grayscale
+- 🎭 **Preset Filters** - 6 quick-apply presets (B&W, Sepia, Warm, Cool, Vintage, High Contrast)
+- 🔄 **Rotation & Flip** - Rotate and flip images
+- 📁 **Drag & Drop Support** - Easy image upload
+- 💾 **Download** - Save edited images as JPEG
+- 📱 **Responsive Design** - Works on desktop, tablet, and mobile
+- ♻️ **Reset** - Quickly undo all changes
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Getting Started
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Prerequisites
+- Node.js 14 or higher
+- npm or yarn
 
-### `npm test`
+### Installation
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+1. Install dependencies:
+```bash
+npm install
+```
 
-### `npm run build`
+2. Start the development server:
+```bash
+npm start
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+3. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## How to Use
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+1. **Upload an Image** - Click the upload button or drag & drop an image
+2. **Adjust Filters** - Use the sliders to adjust brightness, saturation, and other filters
+3. **Apply Presets** - Click any preset button for instant effects
+4. **Rotate/Flip** - Use rotation and flip buttons to transform your image
+5. **Save** - Click the download button to save your edited image
 
-### `npm run eject`
+## Build
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+To create a production build:
+```bash
+npm run build
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+The build folder will be ready for deployment.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Tech Stack
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- **React** - UI framework
+- **Context API** - State management
+- **Canvas API** - Image processing
+- **FontAwesome** - Icons
+- **CSS3** - Styling with media queries
 
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+ 
+ 
